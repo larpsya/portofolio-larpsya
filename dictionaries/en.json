@@ -1,0 +1,61 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "projects": "Projects"
+  },
+  "hero": {
+    "greeting": "Hello, I am",
+    "role": "Larper Developer",
+    "tagline": "Exploring blockchain ecosystems and building decentralized applications (dApps).",
+    "ctaProjects": "View Projects",
+    "ctaContact": "Contact Me"
+  },
+  "about": {
+    "sectionTitle": "ABOUT ME",
+    "greeting": "I AM",
+    "name": "MUHAMMAD RASYA FADILAH",
+    "role": "LARPER DEVELOPER",
+    "bio": "As a Computer Science student enthusiastic about Web3 technology, I focus on exploring and developing decentralized ecosystems.\n\nWith a basic foundation in C++ and Python, I am currently focusing on learning web development and exploring Web3 technologies. I'm highly curious about how crypto projects work under the hood, with the goal of eventually building my own dApps and sharpening my fundamental analysis.",
+    "downloadCv": "DOWNLOAD CV"
+  },
+  "skills": {
+    "title": "Tech",
+    "accent": "Skills"
+  },
+  "experience": {
+    "title": "Work",
+    "accent": "Experience",
+    "technologiesLabel": "Technologies Used",
+    "list": [
+      
+    ]
+  },
+  "certificates": {
+    "title": "Certificates &",
+    "accent": "Awards"
+  },
+  "projects": {
+    "title": "Featured",
+    "accent": "Works",
+    "subtitle": "A collection of projects I've built, ranging from user interfaces to complex backend systems.",
+    "drawer": {
+      "close": "Close",
+      "techStack": "Technologies Used",
+      "viewLive": "View Live Project",
+      "sourceCode": "Source Code"
+    }
+  },
+  "contact": {
+    "title": "Get In",
+    "accent": "Touch",
+    "subtitle": "Have a project idea, a question, or just want to say hi? Feel free to drop a message. I'm always open to new collaborative opportunities.",
+    "name": "Full Name",
+    "namePlaceholder": "Enter your name",
+    "email": "Email Address",
+    "emailPlaceholder": "name@email.com",
+    "message": "Message",
+    "messagePlaceholder": "Tell me about your project or idea...",
+    "send": "Send Message"
+  }
+}

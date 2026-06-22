@@ -1,0 +1,60 @@
+{
+  "navbar": {
+    "home": "Beranda",
+    "about": "Tentang",
+    "projects": "Proyek"
+  },
+  "hero": {
+    "greeting": "Halo, Saya",
+    "role": "Larper Developer",
+    "tagline": "Mengeksplorasi ekosistem blockchain dan membangun aplikasi desentralisasi.",
+    "ctaProjects": "Lihat Proyek",
+    "ctaContact": "Hubungi Saya"
+  },
+  "about": {
+    "sectionTitle": "ABOUT ME",
+    "greeting": "SAYA",
+    "name": "Muhammad Rasya Fadilah",
+    "role": "LARPER DEVELOPER",
+    "bio": "Sebagai mahasiswa Ilmu Komputer yang antusias dengan teknologi Web3, saya berfokus pada eksplorasi dan pengembangan ekosistem desentralisasi.\n\nBerbekal dasar pemrograman C++ dan Python, saat ini saya sedang fokus belajar web development dan mengeksplorasi teknologi Web3. Saya sangat tertarik mengulik cara kerja di balik proyek-proyek kripto, dengan harapan ke depannya bisa membangun dApps sendiri sekaligus menajamkan analisa fundamental saya.",
+    "downloadCv": "UNDUH CV"
+  },
+  "skills": {
+    "title": "Keahlian",
+    "accent": "Teknis"
+  },
+  "experience": {
+    "title": "Pengalaman",
+    "accent": "Kerja",
+    "technologiesLabel": "Teknologi yang Digunakan",
+    "list": [
+    ]
+  },
+  "certificates": {
+    "title": "Sertifikat &",
+    "accent": "Penghargaan"
+  },
+  "projects": {
+    "title": "Karya",
+    "accent": "Terbaik",
+    "subtitle": "Kumpulan proyek yang telah saya bangun, mulai dari desain antarmuka hingga sistem backend yang kompleks.",
+    "drawer": {
+      "close": "Tutup",
+      "techStack": "Teknologi yang Digunakan",
+      "viewLive": "Lihat Proyek Asli",
+      "sourceCode": "Kode Sumber"
+    }
+  },
+  "contact": {
+    "title": "Hubungi",
+    "accent": "Saya",
+    "subtitle": "Punya ide proyek, pertanyaan, atau sekadar ingin menyapa? Jangan ragu untuk mengirimkan pesan. Saya selalu terbuka untuk peluang kolaborasi baru.",
+    "name": "Nama Lengkap",
+    "namePlaceholder": "Masukkan nama Anda",
+    "email": "Alamat Email",
+    "emailPlaceholder": "nama@email.com",
+    "message": "Pesan",
+    "messagePlaceholder": "Ceritakan tentang proyek atau ide Anda...",
+    "send": "Kirim Pesan"
+  }
+}
