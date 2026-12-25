@@ -2,6 +2,7 @@
 
 import { motion, useMotionValue, useTransform, useSpring } from "framer-motion";
 import { Briefcase, Mail } from "lucide-react";
+import Image from "next/image";
 
 interface HeroProps {
   dict: {
@@ -74,7 +75,7 @@ export default function Hero({ dict }: HeroProps) {
           initial={{ opacity: 0, x: 50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="flex-1 flex justify-center md:justify-end"
+          className="flex-1 flex w-full justify-center md:justify-end"
         >
           <div
             className="relative w-full max-w-sm perspective-1000"
@@ -98,26 +99,26 @@ export default function Hero({ dict }: HeroProps) {
               transition={{ type: "spring", stiffness: 300, damping: 30 }}
             >
               {/* PERBAIKAN 1: Hapus 'opacity-80' dan 'mix-blend-overlay' agar foto tampil 100% natural */}
-              <img 
-                src="images/hero2.png" 
+              <Image
+                src="/images/professional-profile.jpeg"
                 alt="Muhammad Rasya Fadilah" 
-                className="w-full h-full object-cover" 
+                fill
+                fetchPriority="high"
+                sizes="(max-width: 768px) 100vw, 384px"
+                className="object-cover"
               />
 
               {/* PERBAIKAN 2: Ubah gradient overlay menjadi transparan natural (hanya gelap di bawah agar teks putih tetap terbaca) */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
 
-              <div className="absolute top-10 left-10 text-white">
-                <h3 className="text-3xl font-black tracking-tight">Muhammad <span className="text-brand-amber">Rasya </span>Fadilah</h3>
-                <p className="text-base font-bold text-white/80">Larper Developer</p>
-              </div>
-
               {/* Bento Detail Bawah: Glassmorphism elegan, transparan tanpa warna ngejreng */}
               <div className="absolute bottom-6 left-6 right-6 flex items-center justify-between text-white p-4 bg-white/10 rounded-full shadow-lg backdrop-blur-md border border-white/10">
                 <div className="flex items-center gap-3">
-                  <img 
-                    src="/images/hero2.png" 
-                    alt="Foto Profil dftvln" 
+                  <Image
+                    src="/images/syafdlah-instagram.jpg"
+                    alt="Foto profil Instagram syafdlah_"
+                    width={40}
+                    height={40}
                     className="w-10 h-10 rounded-full border border-white/20 object-cover"
                   />
                   <div>
