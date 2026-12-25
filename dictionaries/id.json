@@ -6,7 +6,7 @@
   },
   "hero": {
     "greeting": "Halo, Saya",
-    "role": "Larper Developer",
+    "role": "Web3 Developer",
     "tagline": "Mengeksplorasi ekosistem blockchain dan membangun aplikasi desentralisasi.",
     "ctaProjects": "Lihat Proyek",
     "ctaContact": "Hubungi Saya"
@@ -15,7 +15,7 @@
     "sectionTitle": "ABOUT ME",
     "greeting": "SAYA",
     "name": "Muhammad Rasya Fadilah",
-    "role": "LARPER DEVELOPER",
+    "role": "WEB3 DEVELOPER",
     "bio": "Sebagai mahasiswa Ilmu Komputer yang antusias dengan teknologi Web3, saya berfokus pada eksplorasi dan pengembangan ekosistem desentralisasi.\n\nBerbekal dasar pemrograman C++ dan Python, saat ini saya sedang fokus belajar web development dan mengeksplorasi teknologi Web3. Saya sangat tertarik mengulik cara kerja di balik proyek-proyek kripto, dengan harapan ke depannya bisa membangun dApps sendiri sekaligus menajamkan analisa fundamental saya.",
     "downloadCv": "UNDUH CV"
   },

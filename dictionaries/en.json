@@ -6,7 +6,7 @@
   },
   "hero": {
     "greeting": "Hello, I am",
-    "role": "Larper Developer",
+    "role": "Web3 Developer",
     "tagline": "Exploring blockchain ecosystems and building decentralized applications (dApps).",
     "ctaProjects": "View Projects",
     "ctaContact": "Contact Me"
@@ -15,7 +15,7 @@
     "sectionTitle": "ABOUT ME",
     "greeting": "I AM",
     "name": "MUHAMMAD RASYA FADILAH",
-    "role": "LARPER DEVELOPER",
+    "role": "WEB3 DEVELOPER",
     "bio": "As a Computer Science student enthusiastic about Web3 technology, I focus on exploring and developing decentralized ecosystems.\n\nWith a basic foundation in C++ and Python, I am currently focusing on learning web development and exploring Web3 technologies. I'm highly curious about how crypto projects work under the hood, with the goal of eventually building my own dApps and sharpening my fundamental analysis.",
     "downloadCv": "DOWNLOAD CV"
   },
